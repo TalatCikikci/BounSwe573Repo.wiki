@@ -19,8 +19,20 @@ System supports interaction of registered users. Following requirements should b
 ##### Requirement 101: Forgot Password
 ##### Requirement 105: Edit Profile
 ##### Requirement 106: View Profile
+##### Requirement 107: Delete User
+##### Requirement 108: Permission Management
 
-### Feature 2: Trade Products
+### Feature 2: Products
+System keeps track of all the products that are being sold and have been sold, display their basic information and allows them to be searched by users.
+
+##### Requirement 201: Add Product
+##### Requirement 202: Delete Product
+##### Requirement 203: Add Product Category
+##### Requirement 204: Search Product
+##### Requirement 205: Display Product Information
+##### Requirement 206: Add Producer
+##### Requirement 207: Edit Producer
+##### Requirement 208: Delete Producer
 
 ### Feature 3: Social Interactions
 System supports some basic social interaction between the users.
@@ -29,10 +41,17 @@ System supports some basic social interaction between the users.
 ##### Requirement 302: Rate
 ##### Requirement 303: Delete Comment
 ##### Requirement 304: Search User
+##### Requirement 305: Add Announcement
+##### Requirement 306: View Announcement
 
 ### Feature 4: Checkout Register
 System allows the BUKOOP sellers to use its interactive checkout register to calculate the total price of the products a customer wants to buy and manages the inventory automatically when items are checked out.
 
 ##### Requirement 401: Put Items in Cart
+##### Requirement 402: Member Discount
+##### Requirement 403: Check-out Cart
 
-### Feature 5: Administrator Tools
+### Feature 5: Reporting
+System should be able to produce reports of sales and display them to the users.
+
+##### Requirement 501: Report Sales
