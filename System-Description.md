@@ -1,7 +1,11 @@
 ### Table of Contents
 * [Introduction](#introduction)
 * [System Features](#system-features) 
-  1. [Feature 1 : Sign In/Sign Up](#feature-1--sign-insign-up)
+  1. [Feature 1 : User Accounts](#feature-1-user-accounts) 
+  2. [Feature 2 : Products](#feature-1-products) 
+  3. [Feature 3 : Social Interactions](#feature-1-social-interactions) 
+  4. [Feature 4 : Checkout Register](#feature-1-checkout-register) 
+  5. [Feature 5 : Reporting](#feature-1-reporting)
 
 
 # Introduction : 
