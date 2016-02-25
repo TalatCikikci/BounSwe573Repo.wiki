@@ -1,6 +1,6 @@
 ### Table of Contents
-* [Introduction](#introduction)  
-* [System Features](#system-features)  
+1. [Introduction](#introduction)  
+2. [System Features](#system-features)  
   1. [Feature 1 : User Accounts](#feature-1-user-accounts)  
     1. [Requirement 101: Create User Account](#requirement-101-create-user-account)  
     2. [Requirement 102: Login](#requirement-102-login)  
@@ -44,7 +44,21 @@ _Following is a list of features requested by the customer and the breakdown of 
 System supports interaction of registered users. Following requirements should be satisfied to provide user account functionality expected by the customer.
 
 ##### Requirement 101: Create User Account
+Users can create a new account to be able to use some functionality that is not available to unregistered users. Registration is done by filling out a registration form and submitting it to be reviewed by admins. The registration form contains the following fields:
+
+```
+-Username  
+-Password  
+-Password Confirmation  
+-E-Mail Address
+```
+
+* The "Password" and "Password Confirmation" fields must match for the user to be able to proceed with registration.  
+* "Username" must be unique in the system.  
+* "E-Mail" must be unique in the system.  
+
 ##### Requirement 102: Login
+Users are able to login using their username and password. The username and password pair will be compared with the user data in the database; if there is an entry with same username and password pair user will be logged on to the system.
 ##### Requirement 103: Logout
 ##### Requirement 101: Forgot Password
 ##### Requirement 105: Edit Profile
