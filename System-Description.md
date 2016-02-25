@@ -59,7 +59,10 @@ Users can create a new account to be able to use some functionality that is not 
 
 ##### Requirement 102: Login
 Users are able to login using their username and password. The username and password pair will be compared with the user data in the database; if there is an entry with same username and password pair user will be logged on to the system.
+
 ##### Requirement 103: Logout
+Users are able log out of their current sessions. This is done by clicking a "Logout" button.
+
 ##### Requirement 101: Forgot Password
 ##### Requirement 105: Edit Profile
 ##### Requirement 106: View Profile
