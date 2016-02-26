@@ -63,11 +63,20 @@ Users are able to login using their username and password. The username and pass
 ##### Requirement 103: Logout
 Users are able log out of their current sessions. This is done by clicking a "Logout" button.
 
-##### Requirement 101: Forgot Password
+##### Requirement 104: Forgot Password
+Users are able to reset their password when they have lost it.
+
 ##### Requirement 105: Edit Profile
+Users can edit the information on their profile page. This information includes "Real Name" and "Password". Users can also mark certain fields to be hidden to public view if they do not wish other users view them.
+
 ##### Requirement 106: View Profile
+Users can view their and other's profiles, displaying information that has not been as private by others. This includes all profile information by default.
+
 ##### Requirement 107: Delete User
+Administrators can delete a user's profile if it is necessary. The deleted profile should not be removed from the database completely but it should be marked as inactive. This is due to conservation of reports, comments and ratings. The inactive profile is no longer accessible by logging in to the portal.
+
 ##### Requirement 108: Permission Management
+Administrators can allow other users to have elevated permissions. There are certain roles an account can take. These include; "Regular User" "Member", "Volunteer", "Administrator" and "Super Administrator". There is only one Super Administrator user created by default that will manage the system after initial deployment.
 
 ### Feature 2: Products
 System keeps track of all the products that are being sold and have been sold, display their basic information and allows them to be searched by users.
