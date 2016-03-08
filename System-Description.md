@@ -86,7 +86,18 @@ System keeps track of all the products that are being sold and have been sold, d
 ##### Requirement 203: Add Product Category
 ##### Requirement 204: Search Product
 ##### Requirement 205: Display Product Information
-##### Requirement 206: Add Producer
+##### Requirement 206: Add Producer  
+
+```  
+- Name  
+
+- Introductory Text  
+
+- Contact info  
+
+- Location  
+```  
+
 ##### Requirement 207: Edit Producer
 ##### Requirement 208: Delete Producer
 
