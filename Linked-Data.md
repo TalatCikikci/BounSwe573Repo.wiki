@@ -1,16 +1,17 @@
 ##Summary
 
-Annotations can be described as bridges between different resources that provide a relation between them. Today annotations may be encountered in the social web in the form of "comments" and "share"s.  
+Linked Data is a way to create a network of standards-based, machine-readable data across Web sites. It allows an application to start at one piece of Linked Data, and follow embedded links to other pieces of Linked Data that are hosted on different sites across the Web.
 
-Web Annotation Data Model is a framework for the structure of these annotations that aim to make them interoperable and modular, that is; the same relations would be easily used in different platforms without losing meaning and will be extensible when there is a need to add more functionality.  
-
-Web Annotation Data Model does not concern itself with HOW the data will be transferred, as to allow freedom in the used technologies.  
-
-This small image from [W3C's web annotation page](https://www.w3.org/TR/annotation-model/) displays the relationship between body of information, annotation and the target.  
-
-![](https://www.w3.org/TR/annotation-model/images/intro_model.png)
-
+##A Simple Example
+```
+{
+  "@context": "http://json-ld.org/contexts/person.jsonld",
+  "@id": "http://dbpedia.org/resource/John_Lennon",
+  "name": "John Lennon",
+  "born": "1940-10-09",
+  "spouse": "http://dbpedia.org/resource/Cynthia_Lennon"
+}
+```
 ##References
 
-[W3C](https://www.w3.org/TR/annotation-model/)  
-[Wikipedia - Web Annotation](https://en.wikipedia.org/wiki/Web_annotation)
+http://json-ld.org/
