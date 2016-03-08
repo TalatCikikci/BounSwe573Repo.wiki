@@ -78,7 +78,7 @@ Level 3 tasks are indicated by an *italic* font and a pipe (╔ , ╠ , ╚ ) li
 |   3.7.3  | *╠ Prepare Unit Tests*                       |  4 hrs    |  Tue 03.05.16  |  Tue 03.05.16  |                                                    |
 |   3.7.4  | *╠ Prepare Functional Tests*                 |  2 hrs    |  Tue 03.05.16  |  Tue 03.05.16  |                                                    |
 |   3.7.5  | *╚ Sprint 7 Complete*                        |  0 days   |  Tue 03.05.16  |  Tue 03.05.16  | Customer Demo Version 0.7                          |
-|   3.8    |**► Development Complete                      |  0 days   |  Tue 03.05.16  |  Tue 03.05.16  | Functional Test Cases                              |
+|   3.8    |    Development Complete                      |  0 days   |  Tue 03.05.16  |  Tue 03.05.16  | Functional Test Cases                              |
 |  **4**   |**► System Test**                             |**7 days** |**Tue 03.05.16**|**Tue 10.05.16**|                                                    |
 |   4.1    |    Test Completed Product                    |  2 days   |  Tue 03.05.16  |  Thu 05.05.16  |                                                    |
 |   4.2    |    Bugfix                                    |  3 days   |  Thu 05.05.16  |  Sun 08.05.16  |                                                    |
