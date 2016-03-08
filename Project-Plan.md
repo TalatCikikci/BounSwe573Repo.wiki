@@ -90,4 +90,4 @@ Level 3 tasks are indicated by an *italic* font and a pipe (╔ , ╠ , ╚ ) li
 
 *Click on the image to enlarge.*
 
-[[[images/MergenProjectPlan.png]]](images/MergenProjectPlan.png)
+[[[images/BuKoopProjectPlan.png]]](images/MergenProjectPlan.png)
