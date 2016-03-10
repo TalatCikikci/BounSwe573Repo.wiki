@@ -1,4 +1,4 @@
-### Table of Contents
+### Table of Contents  
 1. [Introduction](#introduction)  
 2. [System Features](#system-features)  
   1. [Feature 1 : User Accounts](#feature-1-user-accounts)  
@@ -10,6 +10,7 @@
     6. [Requirement 106: View Profile](#requirement-106-view-profile)  
     7. [Requirement 107: Delete User](#requirement-107-delete-user)  
     8. [Requirement 108: Permission Management](#requirement-108-permission-management)  
+    9. [Requirement 109: Change Password](#requirement-109-change-password)
   2. [Feature 2 : Products](#feature-1-products)  
     1. [Requirement 201: Add Product](#requirement-201-add-product)  
     2. [Requirement 202: Delete Product](#requirement-202-delete-product)  
@@ -27,56 +28,113 @@
     5. [Requirement 305: Add Announcement](#requirement-305-add-announcement)  
     6. [Requirement 306: View Announcement](#requirement-306-view-announcement)  
   4. [Feature 4 : Checkout Register](#feature-1-checkout-register)  
-    1. [Requirement 401: Put Items in Cart](#requirement-401-put-items-in-cart) 
-    2. [Requirement 402: Member Discount](#requirement-402-member-discount) 
-    3. [Requirement 403: Check-out Cart](#requirement-403-check-out-cart)
-  5. [Feature 5 : Reporting](#feature-1-reporting) 
-    1. [Requirement 501: Report Sales](#requirement-501-report-sales)
+    1. [Requirement 401: Put Items in Cart](#requirement-401-put-items-in-cart)  
+    2. [Requirement 402: Member Discount](#requirement-402-member-discount)  
+    3. [Requirement 403: Check-out Cart](#requirement-403-check-out-cart)  
+  5. [Feature 5 : Reporting](#feature-1-reporting)  
+    1. [Requirement 501: Report Sales](#requirement-501-report-sales)  
 
 
-# Introduction : 
-"BounBazaar" system is a public announcement and register system that will be utilized by the BUKOOP initiative. Its main goal is to provide an interactive platform for buyers, producers and sellers of a Food Cooperation. Users are able to learn about producers, search products that are provided and rate and express ideas about them. Users can become registered users to receive announcements and volunteer to help the organization and logistics of the products, as well as their transactions.
+# Introduction :  
+"BounBazaar" system is a public announcement and register system that will be utilized by the BUKOOP initiative. Its main goal is to provide an interactive platform for buyers, producers and sellers of a Food Cooperation. Users are able to learn about producers, search products that are provided and rate and express ideas about them. Users can become registered users to receive announcements and volunteer to help the organization and logistics of the products, as well as their transactions.  
 
-# System Features : 
-_Following is a list of features requested by the customer and the breakdown of implied or agreed requirements related to them._
+# System Features :  
+_Following is a list of features requested by the customer and the breakdown of implied or agreed requirements related to them._  
 
-### Feature 1: User Accounts
-System supports interaction of registered users. Following requirements should be satisfied to provide user account functionality expected by the customer.
+### Feature 1: User Accounts  
+System supports interaction of registered users. Following requirements should be satisfied to provide user account functionality expected by the customer.  
 
-##### Requirement 101: Create User Account
-Users can create a new account to be able to use some functionality that is not available to unregistered users. Registration is done by filling out a registration form and submitting it to be reviewed by admins. The registration form contains the following fields:
+##### Requirement 101: Create User Account  
+Users can create a new account to be able to use some functionality that is not available to unregistered users.  Registration is done by filling out a registration form and submitting it to be reviewed by admins. The registration form contains the following fields:  
 
-```
+```  
 -Username  
 -Password  
 -Password Confirmation  
--E-Mail Address
+-E-Mail Address  
 ```
 
 * The "Password" and "Password Confirmation" fields must match for the user to be able to proceed with registration.  
+* The "Password" and "Password Confirmation" fields must be masked.  
 * "Username" must be unique in the system.  
-* "E-Mail" must be unique in the system.  
+* "E-Mail Address" must be unique in the system.  
 
-##### Requirement 102: Login
-Users are able to login using their username and password. The username and password pair will be compared with the user data in the database; if there is an entry with same username and password pair user will be logged on to the system.
+##### Requirement 102: Login  
+Users are able to login using their username and password. The username and password pair will be compared with the user data in the database; if there is an entry with same username and password pair user will be logged on to the system.  
 
-##### Requirement 103: Logout
-Users are able log out of their current sessions. This is done by clicking a "Logout" button.
+* Login will make use of the following text fields:  
 
-##### Requirement 104: Forgot Password
-Users are able to reset their password when they have lost it.
+```  
+-E-Mail Address  
+-Password  
+```  
+
+* Password field must be masked.  
+
+##### Requirement 103: Logout  
+Users are able log out of their current sessions. This is done by clicking a "Logout" button.  
+
+* When user clicks the "Logout" button, the session should be terminated safely.  
+
+* After logout process is finished, user should be redirected to the home page.  
+
+* A logout successful message should be displayed to the user.  
+
+##### Requirement 104: Forgot Password  
+Users are able to reset their password when they have lost it.  
+
+* After clicking the "Forgot Password" button, user should be redirected to the "Password Reset" page.  
+
+* "Password Reset" page should have the following field:  
+
+```  
+- E-Mail Address  
+```  
+
+* If the entered e-mail address exists in the system, then the system will send that e-mail address an e-mail that contains a randomized password.  
+
+* User's password in the system should be changed at the same time to match the password string sent by mail.  
 
 ##### Requirement 105: Edit Profile
 Users can edit the information on their profile page. This information includes "Real Name" and "Password". Users can also mark certain fields to be hidden to public view if they do not wish other users view them.
 
-##### Requirement 106: View Profile
-Users can view their and other's profiles, displaying information that has not been as private by others. This includes all profile information by default.
+* Fields that are editable are as follows:  
 
-##### Requirement 107: Delete User
-Administrators can delete a user's profile if it is necessary. The deleted profile should not be removed from the database completely but it should be marked as inactive. This is due to conservation of reports, comments and ratings. The inactive profile is no longer accessible by logging in to the portal.
+```  
+- Real Name  
+- Profile Picture  
+- About Me  
+```  
 
-##### Requirement 108: Permission Management
-Administrators can allow other users to have elevated permissions. There are certain roles an account can take. These include; "Regular User" "Member", "Volunteer", "Administrator" and "Super Administrator". There is only one Super Administrator user created by default that will manage the system after initial deployment.
+* Fields have a checkbox next to them. User can check this checkbox to hide the related information from public.
+
+##### Requirement 106: View Profile  
+Users can view their and other's profiles, displaying information that has not been as private by others. This includes all profile information by default.  
+
+* When a user navigates to their profile page they are able to see all the information about themselves.  
+
+* When a user navigates to another user's profile page they can only see information that has not been privatized.  
+
+##### Requirement 107: Delete User  
+Administrators can delete a user's profile if it is necessary. The deleted profile should not be removed from the database completely but it should be marked as inactive. This is due to conservation of reports, comments and ratings. The inactive profile is no longer accessible by logging in to the portal.  
+
+##### Requirement 108: Permission Management  
+Administrators can allow other users to have elevated permissions. There are certain roles an account can take. These include; "Regular User" "Member", "Volunteer", "Administrator" and "Super Administrator". There is only one Super Administrator user created by default that will manage the system after initial deployment.  
+
+##### Requirement 109: Change Password  
+Users can change their password anytime they wish through their profile page.  
+
+* User should be redirected to the "Change Password" page when they click the "Change Password" button.  
+
+* In the "Change Password" page, the users have to enter the following information to change their password:  
+
+```  
+- Current Password  
+- New Password  
+- Confirm New Password  
+```  
+
+* The "Current Password", "New Password" and "Confirm Current Password" fields should be masked.
 
 ### Feature 2: Products
 System keeps track of all the products that are being sold and have been sold, display their basic information and allows them to be searched by users.
