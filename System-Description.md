@@ -116,10 +116,30 @@ Users can view their and other's profiles, displaying information that has not b
 * When a user navigates to another user's profile page they can only see information that has not been privatized.  
 
 ##### Requirement 107: Delete User  
-Administrators can delete a user's profile if it is necessary. The deleted profile should not be removed from the database completely but it should be marked as inactive. This is due to conservation of reports, comments and ratings. The inactive profile is no longer accessible by logging in to the portal.  
+Administrators can delete a user's profile if it is necessary. 
+
+* The deleted profile should not be removed from the database completely but it should be marked as inactive. This is due to conservation of reports, comments and ratings.  
+
+* The inactive profile is no longer accessible by logging in to the portal.  
+
+* The inactive profile will not be displayed in search results.  
+
+* The inactive profile's comments will be shown as written by "Inactive User".  
 
 ##### Requirement 108: Permission Management  
-Administrators can allow other users to have elevated permissions. There are certain roles an account can take. These include; "Regular User" "Member", "Volunteer", "Administrator" and "Super Administrator". There is only one Super Administrator user created by default that will manage the system after initial deployment.  
+Administrators can allow other users to have elevated permissions.  
+
+* There are certain roles an account can take. These include;  
+
+```  
+- Regular User  
+- Member  
+- Volunteer  
+- Administrator  
+- Super Administrator  
+```  
+
+* There is only one "Super Administrator" user, created by default, that will manage the system after the initial deployment.  
 
 ##### Requirement 109: Change Password  
 Users can change their password anytime they wish through their profile page.  
