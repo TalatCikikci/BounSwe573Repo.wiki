@@ -20,6 +20,7 @@
     6. [Requirement 206: Add Producer](#requirement-206-add-producer)  
     7. [Requirement 207: Edit Producer](#requirement-207-edit-producer)  
     8. [Requirement 208: Delete Producer](#requirement-208-delete-producer)  
+    9. [Requirement 209: Add Product to Inventory](#requirement-209-add-product-to-inventory)
   3. [Feature 3 : Social Interactions](#feature-1-social-interactions)  
     1. [Requirement 301: Comment](#requirement-301-comment)  
     2. [Requirement 302: Rate](#requirement-302-rate)  
