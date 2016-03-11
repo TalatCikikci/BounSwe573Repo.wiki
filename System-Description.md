@@ -12,7 +12,7 @@
     8. [Requirement 108: Permission Management](#requirement-108-permission-management)  
     9. [Requirement 109: Change Password](#requirement-109-change-password)
   2. [Feature 2 : Products](#feature-1-products)  
-    1. [Requirement 201: Add Product](#requirement-201-add-product)  
+    1. [Requirement 201: Create Product](#requirement-201-create-product)  
     2. [Requirement 202: Delete Product](#requirement-202-delete-product)  
     3. [Requirement 203: Add Product Category](#requirement-203-add-product-category)  
     4. [Requirement 204: Search Product](#requirement-204-search-product)  
@@ -55,8 +55,11 @@ Users can create a new account to be able to use some functionality that is not 
 ```
 
 * The "Password" and "Password Confirmation" fields must match for the user to be able to proceed with registration.  
+
 * The "Password" and "Password Confirmation" fields must be masked.  
+
 * "Username" must be unique in the system.  
+
 * "E-Mail Address" must be unique in the system.  
 
 ##### Requirement 102: Login  
@@ -154,30 +157,120 @@ Users can change their password anytime they wish through their profile page.
 - Confirm New Password  
 ```  
 
-* The "Current Password", "New Password" and "Confirm Current Password" fields should be masked.
+* The "Current Password", "New Password" and "Confirm Current Password" fields should be masked.  
 
-### Feature 2: Products
-System keeps track of all the products that are being sold and have been sold, display their basic information and allows them to be searched by users.
+### Feature 2: Products  
+System keeps track of all the products that are being sold and have been sold, display their basic information and allows them to be searched by users.  
 
-##### Requirement 201: Add Product
-##### Requirement 202: Delete Product
-##### Requirement 203: Add Product Category
-##### Requirement 204: Search Product
-##### Requirement 205: Display Product Information
-##### Requirement 206: Add Producer  
+##### Requirement 201: Create Product  
+Administrators are able to create new products in the system, as new products are received from the producers.  
+
+* Following information must be entered to create a new product:  
 
 ```  
-- Name  
+- Product Name  
+- Product Producer  
+- Category
+- Product Package Type  
+- Product Package Size  
+- Product Description  
+```  
 
-- Introductory Text  
+* A product can only have one "Category".
 
-- Contact info  
+* "Product Package Type" can be "Liters", "Kgs", "Grams".
 
+* "Product Package Size" is quantity of the product by which it will be sold. For example; it will denote the "1" in "1 liter of milk" or "200" in "200 grams of butter".
+
+* Created product will have a "Quantity" of 0. Quantity will be increased by administrators while they enter products into the inventory.
+
+##### Requirement 202: Delete Product  
+Administrators can remove a product from the database of products if it is necessary.  
+
+* The deleted product will no longer be displayed in the user portal, and will not have it's own product page.  
+
+* Product will not be deleted from the system database and will still contribute to any historical data (reports, purchase history, etc...)  
+
+##### Requirement 203: Add Product Category  
+Administrators can create new categories for products to be sorted in.  
+
+* Created categories must be unique.  
+
+##### Requirement 204: Search Product  
+Users can search the products on the system using a search bar in the header section of the portal.  
+
+* Products can be searched using one or more of the following information:  
+
+```  
+- Product Name  
+- Product Producer  
+- Product Package Type  
+- Product Package Size  
+- Product Description  
+- Product Picture  
+```  
+
+* Search string should be able to search for keywords partially. For example; "pey" search string should be able to find "pey", "peynir" and " peynir ".
+
+* Additionally users can select filters to apply to the search results. Filters may include the following:  
+
+```  
+- Category  
+```  
+
+* Category filter should be selected from a drop-down menu  
+
+##### Requirement 205: Display Product Information  
+Users can navigate to a product's details page and see information about that product.  
+
+* The displayed information includes the following:  
+
+```  
+- Product Name  
+- Product Producer  
+- Product Package Type  
+- Product Package Size  
+- Product Description  
+- Product Picture  
+- Quantity in Stock  
+- Price per Unit  
+- Comments  
+- Producer's Location
+```  
+
+##### Requirement 206: Add Producer  
+Administrators can add new producers to the system to be associated with the products in the inventory.  
+
+* Following information must be entered to create a producer:  
+
+```  
+- Producer Name  
+- Producer Description  
+- Contact Information  
 - Location  
 ```  
 
-##### Requirement 207: Edit Producer
-##### Requirement 208: Delete Producer
+##### Requirement 207: Edit Producer  
+Administrators can edit the producer information if it becomes necessary.  
+
+* Following fields can be edited:  
+
+```  
+- Producer Name  
+- Producer Description  
+- Contact Information  
+- Location  
+```  
+
+##### Requirement 208: Delete Producer  
+Administrators are able to delete producers from the system if it becomes necessary.  
+
+* Once a producer is deleted from the system, all products associated with that producer will have their "Producer" information replaced as "Producer No Longer Available".  
+
+##### Requirement 209: Add Product to Inventory  
+Administrators can enter items into the inventory as they are received from the producers.  
+
+* Administrator will search for the item in the portal and increase it's quantity to enter it into the inventory.
 
 ### Feature 3: Social Interactions
 System supports some basic social interaction between the users.
