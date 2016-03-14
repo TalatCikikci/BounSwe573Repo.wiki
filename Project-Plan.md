@@ -7,8 +7,8 @@
 
 Below is the project plan for BuKoop Project. Plan consists of milestones, tasks and subtasks.  
   
-Level 1 tasks are indicated by **bold** font.  
-Level 2 tasks are indicated by ► symbol.  
+Level 1 tasks are indicated by **bold** font and has a ► symbol.  
+Level 2 tasks are indicated by **bold** font.  
 Level 3 tasks are indicated by an *italic* font and a pipe (╔ , ╠ , ╚ ) linking them.  
   
   
