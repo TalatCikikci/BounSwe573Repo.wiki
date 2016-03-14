@@ -2,6 +2,8 @@
 * [Description](#description)
 * [Project Plan](#project-plan)
 * [Project Gantt Chart](#project-gantt-chart)
+* [Sprint Plans](#sprint-plans)
+  * [Sprint 1 Plan](#sprint-1-plan)
 
 # Description
 
@@ -91,3 +93,7 @@ Below is the project plan for BuKoop Project. Plan consists of milestones, tasks
 *Click on the image to enlarge.*
 
 [[[images/BuKoopProjectPlan.png]]](images/BuKoopProjectPlan.png)
+
+# Sprint Plans
+
+## Sprint 1 Plan
