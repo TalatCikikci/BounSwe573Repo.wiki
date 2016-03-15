@@ -271,17 +271,34 @@ Administrators are able to delete producers from the system if it becomes necess
 ##### Requirement 209: Add Product to Inventory  
 Administrators can enter items into the inventory as they are received from the producers.  
 
-* Administrator will search for the item in the portal and increase it's quantity to enter it into the inventory.
+* Administrator will search for the item in the portal and increase it's quantity to enter it into the inventory.  
 
-### Feature 3: Social Interactions
-System supports some basic social interaction between the users.
+### Feature 3: Social Interactions  
+System supports some basic social interaction between the users.  
 
-##### Requirement 301: Comment
-##### Requirement 302: Rate
-##### Requirement 303: Delete Comment
-##### Requirement 304: Search User
-##### Requirement 305: Add Announcement
+##### Requirement 301: Comment  
+Users can comment on items to express their thoughts to other users of the system.  
+
+* Comments consist of small text fields.  
+
+##### Requirement 302: Rate  
+Users can give points to a product to give feedback about the quality.  
+
+* Point scale will be from 0 to 5.  
+
+##### Requirement 303: Delete Comment  
+Users can delete the comments they have made about an item if they wish to do so.  
+
+##### Requirement 304: Search User  
+Users can search other users on the system.  
+
+* Search keywords will be matched with usernames.  
+
+##### Requirement 305: Add Announcement  
+Members can add announcements to inform the users of the system about major events that are taking place.
+
 ##### Requirement 306: View Announcement
+Members can navigate to the announcements page and see the latest announcements.
 
 ### Feature 4: Checkout Register
 System allows the BUKOOP sellers to use its interactive checkout register to calculate the total price of the products a customer wants to buy and manages the inventory automatically when items are checked out.
