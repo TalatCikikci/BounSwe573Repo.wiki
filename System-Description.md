@@ -36,10 +36,10 @@
     1. [Requirement 501: Report Sales](#requirement-501-report-sales)  
 
 
-# Introduction :  
+# Introduction  
 "BounBazaar" system is a public announcement and register system that will be utilized by the BUKOOP initiative. Its main goal is to provide an interactive platform for buyers, producers and sellers of a Food Cooperation. Users are able to learn about producers, search products that are provided and rate and express ideas about them. Users can become registered users to receive announcements and volunteer to help the organization and logistics of the products, as well as their transactions.  
 
-# System Features :  
+# System Features  
 _Following is a list of features requested by the customer and the breakdown of implied or agreed requirements related to them._  
 
 ### Feature 1: User Accounts  
